@@ -19,7 +19,14 @@ Currently, my work is centered on **Front-End development**, while I continue gr
 - 🤝 Interested in collaborative projects and real-world solutions
 
 ---
+## 📊 GitHub Stats
 
+<div align="rigth">
+  <img height="200em" width="400em" src="https://github-readme-stats-kappa-one-61.vercel.app/api?username=RafaelCamilo1306&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&rank_icon=github"/>
+  <img height="200em" width="400em" src="https://github-readme-stats-kappa-one-61.vercel.app/api/top-langs/?username=RafaelCamilo1306&layout=compact&langs_count=7&theme=tokyonight"/>
+</div>
+
+---
 ## 🛠️ Tech Stack
 
 ### Front-End
@@ -53,18 +60,7 @@ A project I am actively bulding to and using as one of my main academic and prof
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=RafaelCamilo1306&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelCamilo1306&layout=compact&theme=transparent&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RafaelCamilo1306&theme=transparent&hide_border=true" />
-</p>
-
----
 
 ## 📫 Contact
 
